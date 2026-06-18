@@ -130,13 +130,14 @@
         /* Töréspontokra optimalizált tipográfia */
         .responsive-slogan {
             font-size: clamp(1.8rem, 4.5vw, 3.2rem); 
+            line-height: 1.45;
         }
 
         /* Globális védelem a betűk aljának és ékezeteinek levágása ellen */
         .font-display, h1, h2, h3, h4, h5, h6, .marquee-content {
             padding-top: 0.15em;
             padding-bottom: 0.3em;
-            line-height: 1.4;
+            line-height: 1.5;
         }
     </style>
 </head>
@@ -177,7 +178,7 @@
     <section id="about" class="py-16 md:py-24 lg:py-32 px-5 md:px-12 lg:px-24 bg-snow relative z-20 rounded-t-[2rem] md:rounded-t-[3rem] -mt-8 md:-mt-10 shadow-2xl">
         <div class="w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 items-center">
             <div class="space-y-6 md:space-y-8 animate-on-scroll text-center lg:text-left">
-                <h2 class="font-display font-bold text-4xl sm:text-5xl lg:text-7xl text-navy leading-tight">
+                <h2 class="font-display font-bold text-4xl sm:text-5xl lg:text-7xl text-navy leading-snug">
                     Több, mint <br class="hidden lg:block"/><span class="text-azure">esztétika.</span> Hitelesség.
                 </h2>
                 <p class="text-lg sm:text-xl md:text-2xl text-navy/80 font-light leading-relaxed text-balance">
@@ -368,7 +369,7 @@
         <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMSIvPjwvc3ZnPg==')] opacity-30 md:opacity-50"></div>
         
         <div class="w-full max-w-4xl mx-auto bg-snow p-6 sm:p-8 md:p-12 lg:p-16 rounded-3xl md:rounded-[3rem] shadow-[0.375rem_0.375rem_0px_0px_rgba(15,23,42,1)] md:shadow-[1rem_1rem_0px_0px_rgba(15,23,42,1)] border-[3px] md:border-4 border-navy relative animate-on-scroll">
-            <h2 class="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-navy mb-3 md:mb-4 text-center leading-tight">Ragadd meg az előnyt!</h2>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-navy mb-3 md:mb-4 text-center leading-snug">Ragadd meg az előnyt!</h2>
             <p class="text-center text-navy/80 text-sm sm:text-base md:text-xl mb-6 md:mb-12 text-balance px-2">Töltsd ki az alábbi rövid űrlapot, és kérj egy teljesen ingyenes, kötelezettségmentes konzultációt.</p>
             
             <form class="space-y-4 md:space-y-6" onsubmit="event.preventDefault(); alert('Köszönjük! Az üzenet sikeresen elküldve. (Ez egy bemutató oldal)');">
@@ -401,7 +402,7 @@
 
     <!-- Footer -->
     <footer class="bg-navy text-snow pt-16 pb-8 md:pt-32 md:pb-12 px-5 text-center relative z-10 -mt-8 md:-mt-20 overflow-hidden w-full">
-        <h2 class="font-display font-black text-[15vw] md:text-[12vw] leading-none md:leading-tight pb-4 md:pb-6 opacity-20 hover:opacity-100 transition-opacity duration-700 tracking-tighter text-sky selection:bg-transparent cursor-default whitespace-nowrap overflow-visible">INVIOS</h2>
+        <h2 class="font-display font-black text-[15vw] md:text-[12vw] leading-tight md:leading-snug pb-4 md:pb-6 opacity-20 hover:opacity-100 transition-opacity duration-700 tracking-tighter text-sky selection:bg-transparent cursor-default whitespace-nowrap overflow-visible">INVIOS</h2>
         <div class="mt-8 md:mt-12 text-xs md:text-sm opacity-60 flex flex-col md:flex-row justify-center items-center gap-3 md:gap-12">
             <p>© 2026 Invios Kreatív Ügynökség.</p>
             <div class="flex gap-4 justify-center mt-2 md:mt-0">
@@ -507,6 +508,7 @@
     </script>
 </body>
 </html>
+
 
 
 
